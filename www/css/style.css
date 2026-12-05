@@ -239,3 +239,103 @@ main {
   color: #ef4444;
   font-size: 0.85rem;
 }
+
+/* =========================================
+   1. FILTROS DE BÚSQUEDA
+   ========================================= */
+#search-categories,
+#search-sites {
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 14px;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #e2e8f0;
+  box-sizing: border-box;
+  font-size: 0.9rem;
+  transition: border-color 0.2s;
+}
+
+#search-categories:focus,
+#search-sites:focus {
+  outline: none;
+  border-color: #38bdf8; /* Azul celeste al hacer clic */
+}
+
+/* =========================================
+   2. MODAL DE NUEVA CATEGORÍA (DIALOG)
+   ========================================= */
+dialog#category-modal {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 24px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Fondo oscurecido detrás del modal */
+dialog#category-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.65);
+}
+
+dialog#category-modal h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #38bdf8;
+}
+
+/* El desplegable y el texto dentro del modal */
+dialog#category-modal select,
+dialog#category-modal input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #e2e8f0;
+  box-sizing: border-box;
+  font-size: 0.95rem;
+}
+
+/* Botones Cancelar / OK del modal */
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#btn-cancel-category {
+  background-color: #475569;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#btn-cancel-category:hover {
+  background-color: #64748b;
+}
+
+#btn-save-category {
+  background-color: #0284c7;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+#btn-save-category:hover {
+  background-color: #0369a1;
+  transform: translateY(-1px);
+}
